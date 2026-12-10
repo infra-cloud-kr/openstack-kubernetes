@@ -12,7 +12,7 @@
 
 project = 'OpenStack & Kubernetes 한글 문서화 프로젝트'
 copyright = '2026, infra-cloud-kr contributors'
-author = 'infra-cloud-kr contributors'
+author = ""
 
 # -- 일반 설정 ---------------------------------------------------------------
 
